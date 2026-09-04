@@ -1,4 +1,7 @@
 
+  ![image alt](https://github.com/easthies/easthies/blob/dac93c0a3165883839b3b0afc83ad9aed01cdd49/Untitled420_20260903224446.png)
+
+
 <!--
 **easthies/easthies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
