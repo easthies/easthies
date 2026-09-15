@@ -1,5 +1,5 @@
 
-  ![image alt](https://github.com/easthies/easthies/blob/dac93c0a3165883839b3b0afc83ad9aed01cdd49/Untitled420_20260903224446.png)
+  ![image alt](https://github.com/easthies/easthies/blob/7cf5b2f6d9e291bffbc27bcc3c9b296a10c12138/IMG_5948.gif)
 
 
 <!--
