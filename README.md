@@ -1,5 +1,4 @@
 
-  ![image alt](https://github.com/easthies/easthies/blob/3f8a4f1fd6fde9cebc55431a2935e638518ee4e8/E8526D59-DFDD-4596-89EA-E4EDFC3EDC94.gif)
 
 <p align="center">
   <img src="https://github.com/easthies/easthies/blob/3f8a4f1fd6fde9cebc55431a2935e638518ee4e8/E8526D59-DFDD-4596-89EA-E4EDFC3EDC94.gif" width="600" alt="image alt" />
